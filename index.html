@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mentora Dani</title>
+  <meta name="description" content="Plataforma de aprendizagem guiada em Matemática">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%2216%22 fill=%22%23263e73%22/><text x=%2232%22 y=%2243%22 text-anchor=%22middle%22 font-size=%2232%22 fill=%22white%22 font-family=%22Arial%22 font-weight=%22bold%22>D</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Mentora Dani - início">
+      <span class="brand-mark">MD</span>
+      <span>
+        <strong>Mentora Dani</strong>
+        <small>Aprender com autonomia</small>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <button class="nav-link active" data-view="student">Minha jornada</button>
+      <button class="nav-link" data-view="learning">Minha aprendizagem</button>
+      <button class="nav-link" data-view="teacher">Turma</button>
+    </nav>
+  </header>
+
+  <main id="app"></main>
+
+  <template id="chat-message-template">
+    <div class="chat-message">
+      <div class="avatar">D</div>
+      <div class="bubble"></div>
+    </div>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
